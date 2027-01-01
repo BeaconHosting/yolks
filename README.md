@@ -1,39 +1,50 @@
 # Yolks
 
-A curated collection of core images that can be used with BeaconPanel's Egg system. Each image is rebuilt
-periodically to ensure dependencies are always up-to-date.
+The container images [Beacon](https://beaconhosting.org) runs game servers, bots and databases on.
 
-Images are hosted on `ghcr.io` and exist under the `games`, `installers`, and `yolks` spaces. The following logic
-is used when determining which space an image will live under:
+They are copies of the images the [Pterodactyl](https://github.com/pterodactyl/yolks) and
+[Pelican](https://github.com/pelican-eggs/yolks) communities build, unchanged, so each one has the same digest here as
+at its source. Having our own copy means a server still starts if the original is moved or deleted.
 
-* `games` — anything within the `games` folder in the repository. These are images built for running a specific game
-or type of game.
-* `installers` — anything living within the `installers` directory. These images are used by install scripts for different
-Eggs within Pterodactyl, not for actually running a game server. These images are only designed to reduce installation time
-and network usage by pre-installing common installation dependencies such as `curl` and `wget`.
-* `yolks` — these are more generic images that allow different types of games or scripts to run. They're generally just
-a specific version of software and allow different Eggs within Pterodactyl to switch out the underlying implementation. An
-example of this would be something like Java or Python which are used for running bots, Minecraft servers, etc.
+```sh
+docker pull ghcr.io/beaconhosting/yolks:java_21
+```
 
-All of these images are available for `linux/amd64` and `linux/arm64` versions, unless otherwise specified, to use
-these images on an arm system, no modification to them or the tag is needed, they should just work.
+## Images
 
-## Mirrored images
+All are tags of `ghcr.io/beaconhosting/yolks`.
 
-The images Beacon Panel runs are copied from Pterodactyl's and Pelican's (parkervcp, ptero-eggs) registries into
-`ghcr.io/beaconhosting/yolks`, unchanged, by the [Mirror images](.github/workflows/mirror.yml) workflow. Add one by
-adding a line to [`mirror.txt`](mirror.txt). Don't publish a Dockerfile from this repository under a tag listed there:
-live servers run those tags.
+| For | Tags |
+| --- | --- |
+| Java | `java_8`, `java_11`, `java_16`, `java_17`, `java_18`, `java_19`, `java_21`, `java_22`, `java_23`, `java_24`, `java_25`, `java_26`, `java_27` |
+| Bun | `bun_latest` |
+| .NET and Mono | `dotnet_6`, `dotnet_8`, `dotnet_9`, `mono_latest` |
+| MariaDB | `mariadb_10.3`, `mariadb_10.4`, `mariadb_10.5`, `mariadb_10.6`, `mariadb_10.7`, `mariadb_11.2`, `mariadb_11.3`, `mariadb_11.4`, `mariadb_11.5`, `mariadb_11.6` |
+| MongoDB | `mongodb_4`, `mongodb_5`, `mongodb_6`, `mongodb_7`, `mongodb_8` |
+| PostgreSQL | `postgres_9`, `postgres_10`, `postgres_11`, `postgres_12`, `postgres_13`, `postgres_14`, `postgres_16`, `postgres_17`, `postgres_18` |
+| Redis | `redis_5`, `redis_6`, `redis_7`, `redis_8` |
+| SteamCMD | `steamcmd-dotnet`, `steamcmd-proton`, `steamcmd-sniper`, `steamcmd-ubuntu` |
+| Games | `games_source`, `games-dayz`, `games-arma3`, `games-valheim`, `games-rust`, `games-source` |
+| Wine | `wine_devel`, `wine_latest`, `wine_staging` |
+| Plain Debian | `debian` |
 
-## Contributing
+Tags ending in a digest, such as `nodejs_24-9bea7a00f841`, are fixed versions that Beacon Panel runs. They never change.
 
-When adding a new version to an existing image, such as `java v42`, you'd add it within a child folder of `java`, so
-`java/42/Dockerfile` for example. Please also update the correct `.github/workflows` file to ensure that this new version
-is tagged correctly.
+## How it works
 
-## Available Images
+[`mirror.txt`](mirror.txt) lists every image and the tag it gets here. The
+[Mirror images](.github/workflows/mirror.yml) workflow copies them every Monday, and whenever the list changes.
 
-### [Bun](/bun)
+To add an image, add a line to `mirror.txt`:
 
-* [`Bun Latest`](/bun/latest)
-  * `ghcr.io/beaconhosting/yolks:bun_latest`
+```
+ghcr.io/parkervcp/yolks:java_21 java_21
+```
+
+Live servers run these tags, so don't publish anything else under them, and don't remove a fixed version that a server
+may still use.
+
+## Credits
+
+The images are the work of the Pterodactyl and Pelican maintainers and contributors. This repository is under the
+[MIT licence](LICENSE); the software inside each image keeps its own.

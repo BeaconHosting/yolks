@@ -13,30 +13,6 @@ jobs:
     strategy:
       matrix:
         include:
-          - context: ./bun
-            dockerfile: ./bun/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:bun_latest
-          - context: ./postgres/16
-            dockerfile: ./postgres/16/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_16
-          - context: ./postgres/14
-            dockerfile: ./postgres/14/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_14
-          - context: ./postgres/13
-            dockerfile: ./postgres/13/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_13
-          - context: ./postgres/12
-            dockerfile: ./postgres/12/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_12
-          - context: ./postgres/11
-            dockerfile: ./postgres/11/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_11
-          - context: ./postgres/10
-            dockerfile: ./postgres/10/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_10
-          - context: ./postgres/9
-            dockerfile: ./postgres/9/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:postgres_9
           - context: ./java/8
             dockerfile: ./java/8/Dockerfile
             tag: ghcr.io/beaconhosting/yolks:java_8
@@ -67,50 +43,6 @@ jobs:
           - context: ./java/16j9
             dockerfile: ./java/16j9/Dockerfile
             tag: ghcr.io/beaconhosting/yolks:java_16j9
-          # MariaDB
-          - context: ./mariadb/10.3
-            dockerfile: ./mariadb/10.3/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_10.3
-          - context: ./mariadb/10.4
-            dockerfile: ./mariadb/10.4/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_10.4
-          - context: ./mariadb/10.5
-            dockerfile: ./mariadb/10.5/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_10.5
-          - context: ./mariadb/10.6
-            dockerfile: ./mariadb/10.6/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_10.6
-          - context: ./mariadb/10.7
-            dockerfile: ./mariadb/10.7/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_10.7
-          - context: ./mariadb/11.2
-            dockerfile: ./mariadb/11.2/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_11.2
-          - context: ./mariadb/11.3
-            dockerfile: ./mariadb/11.3/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_11.3
-          - context: ./mariadb/11.4
-            dockerfile: ./mariadb/11.4/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_11.4
-          - context: ./mariadb/11.5
-            dockerfile: ./mariadb/11.5/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_11.5
-          - context: ./mariadb/11.6
-            dockerfile: ./mariadb/11.6/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mariadb_11.6
-          # MongoDB
-          - context: ./mongodb/5
-            dockerfile: ./mongodb/5/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mongodb_5
-          - context: ./mongodb/6
-            dockerfile: ./mongodb/6/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mongodb_6
-          - context: ./mongodb/7
-            dockerfile: ./mongodb/7/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mongodb_7
-          - context: ./mongodb/8
-            dockerfile: ./mongodb/8/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:mongodb_8
           # NodeJS
           - context: ./nodejs/12
             dockerfile: ./nodejs/12/Dockerfile
@@ -170,19 +102,6 @@ jobs:
           - context: ./python/3.9
             dockerfile: ./python/3.9/Dockerfile
             tag: ghcr.io/beaconhosting/yolks:python_3.9
-          # Redis
-          - context: ./redis/5
-            dockerfile: ./redis/5/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:redis_5
-          - context: ./redis/6
-            dockerfile: ./redis/6/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:redis_6
-          - context: ./redis/7
-            dockerfile: ./redis/7/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:redis_7
-          - context: ./redis/8
-            dockerfile: ./redis/8/Dockerfile
-            tag: ghcr.io/beaconhosting/yolks:redis_8
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-qemu-action@v3

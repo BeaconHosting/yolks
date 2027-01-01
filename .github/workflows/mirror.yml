@@ -17,12 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      packages: write
     steps:
       - uses: actions/checkout@v4
       - name: Sign in
         env:
-          TOKEN: ${{ secrets.REGISTRY_TOKEN }}
-        run: echo "$TOKEN" | skopeo login ghcr.io -u "${{ github.repository_owner }}" --password-stdin
+          TOKEN: ${{ github.token }}
+        run: echo "$TOKEN" | skopeo login ghcr.io -u "${{ github.actor }}" --password-stdin
       - name: Copy
         run: |
           grep -vE '^(#|$)' mirror.txt | xargs -P 8 -L 1 bash -c '

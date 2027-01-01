@@ -18,6 +18,13 @@ example of this would be something like Java or Python which are used for runnin
 All of these images are available for `linux/amd64` and `linux/arm64` versions, unless otherwise specified, to use
 these images on an arm system, no modification to them or the tag is needed, they should just work.
 
+## Mirrored images
+
+The images Beacon Panel runs are copied from Pterodactyl's and Pelican's (parkervcp, ptero-eggs) registries into
+`ghcr.io/beaconhosting/yolks`, unchanged, by the [Mirror images](.github/workflows/mirror.yml) workflow. Add one by
+adding a line to [`mirror.txt`](mirror.txt). Don't publish a Dockerfile from this repository under a tag listed there:
+live servers run those tags.
+
 ## Contributing
 
 When adding a new version to an existing image, such as `java v42`, you'd add it within a child folder of `java`, so

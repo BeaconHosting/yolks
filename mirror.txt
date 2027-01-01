@@ -1,0 +1,61 @@
+# <upstream image> <tag in ghcr.io/beaconhosting/yolks>
+# Copied as they are, so an image keeps its digest here.
+
+# Pinned: the panel runs these by digest. The tag only keeps the registry from
+# treating them as unused; don't remove one while a server may still run it.
+ghcr.io/parkervcp/yolks@sha256:f4e18fadc9b2f2d1a300bffee78e5b87cccde4544e512acc36a1d370c1340121 debian-f4e18fadc9b2
+ghcr.io/parkervcp/yolks@sha256:3e35919b65eb26cb92fc6daa4b6a4629e413ceeeb6a7793900a905add20320c1 voice_mumble-3e35919b65eb
+ghcr.io/parkervcp/yolks@sha256:679dba78e2ac43b69d8ff1e7676999e298f710feb4964ce1baaa88220686302c nodejs_20-679dba78e2ac
+ghcr.io/parkervcp/yolks@sha256:4f39280ee390e31df51b035c857c69c48cc598f999eea7ffc76ff476be8e2d14 nodejs_22-4f39280ee390
+ghcr.io/parkervcp/yolks@sha256:9bea7a00f841600bb163e8df89747a5a69469c566c15d3597c10f24b6be280a9 nodejs_24-9bea7a00f841
+ghcr.io/parkervcp/yolks@sha256:0c8d0c1eeafc21b18a39f91cb248a2c1921af52c4bcf1534e94b8044ac11254b bun-0c8d0c1eeafc
+ghcr.io/parkervcp/yolks@sha256:4dcb3f7451d69eff90ab4e17adb132aa46e801788751bb03d82922781b26412c python_3.11-4dcb3f7451d6
+ghcr.io/parkervcp/yolks@sha256:115bdca08083031e09d192457171a644905b148915ccf2b9d84cde970bb23dd9 python_3.12-115bdca08083
+ghcr.io/parkervcp/yolks@sha256:31a17b55104ed304e39608986f90d636c48984fa621532456890c5b05ec5f73e python_3.13-31a17b55104e
+ghcr.io/parkervcp/yolks@sha256:f7a37c924f320d56cb6263904d585ac1a221fdfece399548c5df22121122f6d4 java_17-f7a37c924f32
+ghcr.io/parkervcp/yolks@sha256:5b088a580884d2612f6f696dc79db01f6a51028f901299409a5ffa1e463464c7 java_17-5b088a580884
+ghcr.io/parkervcp/yolks@sha256:bb2d0c02e62ca304dea04bf019830a19bd19f321e885c7dfc85b9c63057e68d8 java_21-bb2d0c02e62c
+ghcr.io/parkervcp/yolks@sha256:80473d2d60c540c85a6e31f78ab698992882765e74b39219092fb8d704aa0d72 java_21-80473d2d60c5
+ghcr.io/parkervcp/yolks@sha256:b53bfae07e6012751233fd7da8f5446a3e6229a6a363418c597513a58d73c789 java_25-b53bfae07e60
+ghcr.io/parkervcp/yolks@sha256:6a1195be445cb91c835e44a907645dc2add334bdd07f0116ed38def05c9659c0 dotnet_7-6a1195be445c
+ghcr.io/parkervcp/yolks@sha256:81874feb2d5d16a2fcdb2041bb4d276ab61982a86f05b17be1c9d047e2ea9d41 dotnet_8-81874feb2d5d
+ghcr.io/parkervcp/yolks@sha256:147007122e9fc26b7c4ab437e42789a1738b9fb15a269e0f797d92425e0eeea7 dotnet_10-147007122e9f
+ghcr.io/parkervcp/yolks@sha256:75fae73e9a3bd456e5b727a06765466c0a36d6e5d07947667f5474036277ef8b mariadb_10.6-75fae73e9a3b
+ghcr.io/parkervcp/yolks@sha256:c1b1e7df71bb0253aa12c55d6f71d84692ca01b22b690b9ab2d207cd58dacb97 mariadb_11.4-c1b1e7df71bb
+ghcr.io/parkervcp/yolks@sha256:541bae2536f5224f4023ba2ff9a04db4e50acd9ecc27d88656b0837975f1b6b8 postgres_14-541bae2536f5
+ghcr.io/parkervcp/yolks@sha256:a5b201f7b7a0231894a5a6792d109f512aaf7e03f07a894d619b4e151f784b8d postgres_16-a5b201f7b7a0
+ghcr.io/parkervcp/yolks@sha256:99c36d1e76654f346a3279e9cb90d33ce5d24205147744ce4b6aa975d25f2a43 postgres_17-99c36d1e7665
+ghcr.io/parkervcp/yolks@sha256:a24e0689eca023d30cfa5cc84d6b114e751b1d6daccac49cc7cc13056d6befdd postgres_18-a24e0689eca0
+ghcr.io/parkervcp/yolks@sha256:65c6ae5bc6c3658d83d3e3bd9d9fc639f028f9c0f4b9b4fcb834533f4a9b5f45 redis_7-65c6ae5bc6c3
+ghcr.io/parkervcp/yolks@sha256:d81bbdb5c40e415e90736e13d5df2aa73e7ae0c38adbc208de26ec52a0eb7396 redis_8-d81bbdb5c40e
+ghcr.io/ptero-eggs/steamcmd@sha256:c8a93dc0e256d1dba10aed6a0d8d6e739d4f1809f4e3b7428d0c01adc6e6e68b steamcmd-debian-c8a93dc0e256
+ghcr.io/ptero-eggs/steamcmd@sha256:6dfcaa7b6ea739aef050686774a11202c2afcf75ab9f50c6bb7994cb69c389cc steamcmd-proton-6dfcaa7b6ea7
+ghcr.io/ptero-eggs/steamcmd@sha256:a575fba1ff6451d74066f0fcbb3a21be0ffaa48993e1256ed5b3baeee402d853 steamcmd-sniper-a575fba1ff64
+ghcr.io/pelican-eggs/games@sha256:db30b4023f978c91c60b88d4c756a7365aa94982edfb168a9dde789c3138fd87 games-rust-db30b4023f97
+
+# Moving: refreshed every week, as upstream rebuilds them with security fixes.
+ghcr.io/pterodactyl/yolks:java_8 java_8
+ghcr.io/pterodactyl/yolks:java_11 java_11
+ghcr.io/pterodactyl/yolks:java_16 java_16
+ghcr.io/pterodactyl/yolks:java_17 java_17
+ghcr.io/pterodactyl/yolks:java_18 java_18
+ghcr.io/pterodactyl/yolks:java_19 java_19
+ghcr.io/pterodactyl/yolks:java_21 java_21
+ghcr.io/pterodactyl/yolks:java_22 java_22
+ghcr.io/pterodactyl/yolks:java_23 java_23
+ghcr.io/pterodactyl/yolks:java_24 java_24
+ghcr.io/pterodactyl/yolks:java_25 java_25
+ghcr.io/pterodactyl/yolks:java_27 java_27
+ghcr.io/parkervcp/yolks:debian debian
+ghcr.io/parkervcp/yolks:dotnet_6 dotnet_6
+ghcr.io/parkervcp/yolks:games_source games_source
+ghcr.io/parkervcp/yolks:mono_latest mono_latest
+ghcr.io/parkervcp/yolks:wine_devel wine_devel
+ghcr.io/parkervcp/yolks:wine_latest wine_latest
+ghcr.io/parkervcp/yolks:wine_staging wine_staging
+ghcr.io/parkervcp/steamcmd:dotnet steamcmd-dotnet
+ghcr.io/parkervcp/steamcmd:proton steamcmd-proton
+ghcr.io/parkervcp/steamcmd:ubuntu steamcmd-ubuntu
+ghcr.io/parkervcp/games:dayz games-dayz
+ghcr.io/parkervcp/games:rust games-rust
+ghcr.io/parkervcp/games:source games-source

@@ -49,8 +49,6 @@ ghcr.io/parkervcp/yolks:java_26 java_26
 ghcr.io/pterodactyl/yolks:java_27 java_27
 ghcr.io/parkervcp/yolks:debian debian
 ghcr.io/parkervcp/yolks:dotnet_6 dotnet_6
-ghcr.io/parkervcp/yolks:dotnet_8 dotnet_8
-ghcr.io/parkervcp/yolks:dotnet_9 dotnet_9
 ghcr.io/parkervcp/yolks:games_source games_source
 ghcr.io/parkervcp/yolks:mono_latest mono_latest
 ghcr.io/parkervcp/yolks:wine_devel wine_devel
@@ -58,10 +56,7 @@ ghcr.io/parkervcp/yolks:wine_latest wine_latest
 ghcr.io/parkervcp/yolks:wine_staging wine_staging
 ghcr.io/parkervcp/steamcmd:dotnet steamcmd-dotnet
 ghcr.io/parkervcp/steamcmd:proton steamcmd-proton
-ghcr.io/parkervcp/steamcmd:sniper steamcmd-sniper
 ghcr.io/parkervcp/steamcmd:ubuntu steamcmd-ubuntu
 ghcr.io/parkervcp/games:dayz games-dayz
-ghcr.io/parkervcp/games:arma3 games-arma3
-ghcr.io/parkervcp/games:valheim games-valheim
 ghcr.io/parkervcp/games:rust games-rust
 ghcr.io/parkervcp/games:source games-source

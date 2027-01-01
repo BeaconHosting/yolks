@@ -17,9 +17,9 @@ All are tags of `ghcr.io/beaconhosting/yolks`.
 | For | Tags |
 | --- | --- |
 | Java | `java_8`, `java_11`, `java_16`, `java_17`, `java_18`, `java_19`, `java_21`, `java_22`, `java_23`, `java_24`, `java_25`, `java_26`, `java_27` |
-| .NET and Mono | `dotnet_6`, `dotnet_8`, `dotnet_9`, `mono_latest` |
-| SteamCMD | `steamcmd-dotnet`, `steamcmd-proton`, `steamcmd-sniper`, `steamcmd-ubuntu` |
-| Games | `games_source`, `games-dayz`, `games-arma3`, `games-valheim`, `games-rust`, `games-source` |
+| .NET and Mono | `dotnet_6`, `mono_latest` |
+| SteamCMD | `steamcmd-dotnet`, `steamcmd-proton`, `steamcmd-ubuntu` |
+| Games | `games_source`, `games-dayz`, `games-rust`, `games-source` |
 | Wine | `wine_devel`, `wine_latest`, `wine_staging` |
 | Plain Debian | `debian` |
 

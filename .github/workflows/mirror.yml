@@ -1,0 +1,31 @@
+# Copies the images in mirror.txt into ghcr.io/beaconhosting/yolks, digests kept.
+name: Mirror images
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
+  push:
+    paths:
+      - mirror.txt
+      - .github/workflows/mirror.yml
+
+# One at a time: two runs could push the same tag.
+concurrency: mirror
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sign in
+        env:
+          TOKEN: ${{ github.token }}
+        run: echo "$TOKEN" | skopeo login ghcr.io -u "${{ github.actor }}" --password-stdin
+      - name: Copy
+        run: |
+          grep -vE '^(#|$)' mirror.txt | xargs -P 8 -L 1 bash -c '
+            skopeo copy --quiet --all --preserve-digests --retry-times 3 \
+              "docker://$0" "docker://ghcr.io/beaconhosting/yolks:$1" && echo "ok $1" || { echo "::error::$1 failed"; exit 1; }'
